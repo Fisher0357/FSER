@@ -68,4 +68,19 @@ sim$summary[, c("method", "seed", "K", "es_ise")]
 
 Use `noise = "t3"` for heavy-tailed errors or `hetero = 1L` for varying error scale. Set `selection = "cv"` for five-fold cross-validation or `"cpv"` for cumulative proportion of variance.
 
-The paper 
+The paper reports mean ISE over 1,000 replications per setting. The single-replication function uses the primary seed. The historical batch retry procedure is separate from this package.
+
+## Function guide
+
+| Task | Functions |
+| --- | --- |
+| Fit a model and inspect its coefficients | `fesr_fit()`, `coef()` |
+| Predict responses or extract component contributions | `predict()` |
+| Compute scores and fit a benchmark | `fesr_score()`, `fesr_baseline()` |
+| Load data and reproduce a paired split | `fesr_data()`, `fesr_split()`, `fesr_application()` |
+| Generate curves and evaluate recovery | `fesr_simulate()`, `fesr_ise()`, `fesr_replicate()` |
+
+
+## Use and redistribution
+
+Version 1.0.0 is a research replication build. Its bundled `LICENSE` grants no new public redistribution rights. See `inst/extdata/README.txt` in the source archive for data provenance and consult the original providers' terms before redistributing data.
